@@ -39,11 +39,9 @@ Model Context Protocol servers that expose Meta APIs to LLM agents (Claude, Curs
 
 - [notfair-plugin](https://github.com/nowork-studio/notfair-plugin) - Open-source SEO, GEO, and marketing skills for AI agents (incl. Meta Ads).
 - [pipeboard-co/meta-ads-mcp](https://github.com/pipeboard-co/meta-ads-mcp) - Meta Ads (Facebook/Instagram) MCP server for Claude, ChatGPT, Perplexity & Cursor.
-- [google-meta-ads-ga4-mcp](https://github.com/irinabuht12-oss/google-meta-ads-ga4-mcp) - Unified MCP server for Google Ads, Meta Ads & GA4.
 - [meta-ads-analyzer](https://github.com/mathiaschu/meta-ads-analyzer) - Meta Ads analyzer skill + MCP for Claude Code (Breakdown/Learning-phase insights).
 - [amekala/ads-mcp](https://github.com/amekala/ads-mcp) - MCP server managing campaigns across Google, Meta & LinkedIn Ads.
 - [mikusnuz/meta-ads-mcp](https://github.com/mikusnuz/meta-ads-mcp) - MCP server for Meta Marketing API v25.0 — 135 tools for FB & IG ads.
-- [markifact-mcp](https://github.com/markifact/markifact-mcp) - MCP for Google Ads, Meta Ads, GA4, TikTok & LinkedIn Ads.
 - [armavita-meta-ads-mcp](https://github.com/EfrainTorres/armavita-meta-ads-mcp) - IG & FB MCP for Meta Marketing API v26 with secure token redaction.
 - [oliverames/meta-mcp-server](https://github.com/oliverames/meta-mcp-server) - 200+ tool MCP server covering Meta's business platform (archived).
 - [facebook-ads-library-mcp](https://github.com/proxy-intell/facebook-ads-library-mcp) - MCP server querying Facebook's public Ad Library.
