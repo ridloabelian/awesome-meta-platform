@@ -1,0 +1,55 @@
+name: Weekly Catalog Audit
+
+on:
+  schedule:
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  weekly-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run catalog audit and regenerate CATALOG_AUDIT.md
+        id: audit
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/audit_catalog.py --write-audit --check --report-file audit-report.md
+
+      - name: Commit and push updated CATALOG_AUDIT.md
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add CATALOG_AUDIT.md
+          if git diff --staged --quiet; then
+            echo "No changes to CATALOG_AUDIT.md."
+          else
+            git commit -m "chore(audit): refresh weekly CATALOG_AUDIT.md [skip ci]"
+            git push
+          fi
+
+      - name: Report catalog issues
+        if: steps.audit.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TITLE="chore: weekly catalog audit found issues"
+          gh label create maintenance --color 0866FF --description "Catalog maintenance" 2>/dev/null || true
+          gh label create broken-link --color D93F0B --description "Broken or stale catalog link" 2>/dev/null || true
+          EXISTING=$(gh issue list --repo "${{ github.repository }}" --state open --search "in:title \"$TITLE\"" --json number,title --jq ".[] | select(.title == \"$TITLE\") | .number" | head -n 1)
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" --repo "${{ github.repository }}" --body-file audit-report.md
+          else
+            gh issue create --repo "${{ github.repository }}" --title "$TITLE" --body-file audit-report.md --label maintenance --label broken-link || \
+              gh issue create --repo "${{ github.repository }}" --title "$TITLE" --body-file audit-report.md
+          fi
+          exit 1
