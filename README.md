@@ -37,14 +37,14 @@
 
 Model Context Protocol servers that expose Meta APIs to LLM agents (Claude, Cursor, ChatGPT).
 
-- [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, GEO, Google Ads & Meta Ads.
+- [notfair-plugin](https://github.com/nowork-studio/notfair-plugin) - Open-source SEO, GEO, and marketing skills for AI agents (incl. Meta Ads).
 - [pipeboard-co/meta-ads-mcp](https://github.com/pipeboard-co/meta-ads-mcp) - Meta Ads (Facebook/Instagram) MCP server for Claude, ChatGPT, Perplexity & Cursor.
 - [google-meta-ads-ga4-mcp](https://github.com/irinabuht12-oss/google-meta-ads-ga4-mcp) - Unified MCP server for Google Ads, Meta Ads & GA4.
 - [meta-ads-analyzer](https://github.com/mathiaschu/meta-ads-analyzer) - Meta Ads analyzer skill + MCP for Claude Code (Breakdown/Learning-phase insights).
 - [amekala/ads-mcp](https://github.com/amekala/ads-mcp) - MCP server managing campaigns across Google, Meta & LinkedIn Ads.
 - [mikusnuz/meta-ads-mcp](https://github.com/mikusnuz/meta-ads-mcp) - MCP server for Meta Marketing API v25.0 — 135 tools for FB & IG ads.
 - [markifact-mcp](https://github.com/markifact/markifact-mcp) - MCP for Google Ads, Meta Ads, GA4, TikTok & LinkedIn Ads.
-- [armavita-meta-ads-mcp](https://github.com/EfrainTorres/armavita-meta-ads-mcp) - IG & FB MCP for Meta Marketing API v25 with secure token redaction.
+- [armavita-meta-ads-mcp](https://github.com/EfrainTorres/armavita-meta-ads-mcp) - IG & FB MCP for Meta Marketing API v26 with secure token redaction.
 - [oliverames/meta-mcp-server](https://github.com/oliverames/meta-mcp-server) - 200+ tool MCP server covering Meta's business platform (archived).
 - [facebook-ads-library-mcp](https://github.com/proxy-intell/facebook-ads-library-mcp) - MCP server querying Facebook's public Ad Library.
 
@@ -52,16 +52,16 @@ Model Context Protocol servers that expose Meta APIs to LLM agents (Claude, Curs
 
 Maintained by Meta / Facebook orgs.
 
-- [facebook-python-business-sdk](https://github.com/facebook/facebook-python-business-sdk) - Official Python SDK for Meta Marketing APIs.
-- [facebook-php-business-sdk](https://github.com/facebook/facebook-php-business-sdk) - Official PHP SDK for Meta Marketing API.
-- [facebook-nodejs-business-sdk](https://github.com/facebook/facebook-nodejs-business-sdk) - Official Node.js SDK for Meta Marketing APIs.
-- [facebook-java-business-sdk](https://github.com/facebook/facebook-java-business-sdk) - Official Java SDK for Meta Marketing APIs.
-- [facebook-ruby-business-sdk](https://github.com/facebook/facebook-ruby-business-sdk) - Official Ruby SDK for Meta Marketing API.
-- [facebook-business-sdk-codegen](https://github.com/facebook/facebook-business-sdk-codegen) - Codegen project generating the official business SDKs.
+- [facebook-python-business-sdk](https://github.com/meta/facebook-python-business-sdk) - Official Python SDK for Meta Marketing APIs.
+- [facebook-php-business-sdk](https://github.com/meta/facebook-php-business-sdk) - Official PHP SDK for Meta Marketing API.
+- [facebook-nodejs-business-sdk](https://github.com/meta/facebook-nodejs-business-sdk) - Official Node.js SDK for Meta Marketing APIs.
+- [facebook-java-business-sdk](https://github.com/meta/facebook-java-business-sdk) - Official Java SDK for Meta Marketing APIs.
+- [facebook-ruby-business-sdk](https://github.com/meta/facebook-ruby-business-sdk) - Official Ruby SDK for Meta Marketing API.
+- [facebook-business-sdk-codegen](https://github.com/meta/facebook-business-sdk-codegen) - Codegen project generating the official business SDKs.
 - [WhatsApp-Nodejs-SDK](https://github.com/WhatsApp/WhatsApp-Nodejs-SDK) - Official Meta WhatsApp Cloud API Node.js SDK (archived).
 - [graph-api-webhooks-samples](https://github.com/fbsamples/graph-api-webhooks-samples) - Official sample clients for Graph API & Instagram webhooks (archived).
 - [whatsapp-api-examples](https://github.com/fbsamples/whatsapp-api-examples) - Official WhatsApp Cloud API usage examples.
-- [capi-param-builder](https://github.com/facebook/capi-param-builder) - Official Conversions API parameter-quality builder.
+- [capi-param-builder](https://github.com/meta/capi-param-builder) - Official Conversions API parameter-quality builder.
 
 ## Marketing API / Ads (Community)
 
@@ -78,6 +78,7 @@ Maintained by Meta / Facebook orgs.
 - [facebook-conversion-api-nextjs](https://github.com/RivercodeAB/facebook-conversion-api-nextjs) - Server-side Meta Conversions API integration for Next.js.
 - [ConversionsAPI-Client-for-GoogleTagManager](https://github.com/facebookincubator/ConversionsAPI-Client-for-GoogleTagManager) - Meta CAPI client for server-side GTM (archived).
 - [capi-for-offline-events](https://github.com/fbsamples/capi-for-offline-events) - Sample script for uploading offline events via CAPI (archived).
+
 ## Graph API Clients
 
 - [mobolic/facebook-sdk](https://github.com/mobolic/facebook-sdk) - Widely-used Python SDK for Facebook's Graph API.
@@ -122,7 +123,7 @@ Tools for analyzing public ads (Meta Ad Library). Respect Meta's terms & rate li
 - [MetaAdsCollector](https://github.com/promisingcoder/MetaAdsCollector) - Collect ads from the Meta Ad Library, no API key required.
 - [meta-ads-scraper](https://github.com/athm793/meta-ads-scraper) - Self-hosted Ad Library research tool (keyword/advertiser).
 - [fb_ad_scraper](https://github.com/ChrisFeldmeier/fb_ad_scraper) - Meta Ads Library scraper.
-- [Meta-Ads-Spy-Claude-Code-Airtable](https://github.com/krusemediallc/Meta-Ads-Spy-Claude-Code-Airtable) - Pull competitor ads from Meta Ad Library into Airtable via Claude Code.
+- [Meta-Ads-Spy-Claude-Code-Airtable](https://github.com/mrpaidsocial/Meta-Ads-Spy-Claude-Code-Airtable) - Pull competitor ads from Meta Ad Library into Airtable via Claude Code.
 - [AdsOnSheets](https://github.com/konkomaji/AdsOnSheets) - Meta Ads monitoring dashboard built on Google Sheets.
 
 ---
