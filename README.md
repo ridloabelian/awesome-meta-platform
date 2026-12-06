@@ -4,9 +4,9 @@
 
 # Awesome Meta Platform [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**A curated list of open-source tools, SDKs, and MCP servers for the Meta platform ecosystem — Marketing API (Ads), Graph API, Conversions API, WhatsApp Cloud API, Instagram, and Messenger.**
+**A curated list of open-source tools, SDKs, and MCP servers for the Meta platform ecosystem — Marketing API (Ads), Graph API, Conversions API, WhatsApp Cloud API, Instagram, Threads API, and Messenger.**
 
-<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=22&pause=1000&color=0866FF&center=true&vCenter=true&width=600&lines=Meta+Ads+%C2%B7+Graph+API+%C2%B7+CAPI;WhatsApp+Cloud+%C2%B7+Instagram+%C2%B7+Messenger;Official+SDKs+%2B+MCP+servers+%2B+community+tools" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=22&pause=1000&color=0866FF&center=true&vCenter=true&width=600&lines=Meta+Ads+%C2%B7+Graph+API+%C2%B7+CAPI;WhatsApp+Cloud+%C2%B7+Instagram+%C2%B7+Threads+%C2%B7+Messenger;Official+SDKs+%2B+MCP+servers+%2B+community+tools" alt="Typing SVG" />
 
 ![Stars](https://img.shields.io/github/stars/ridloabelian/awesome-meta-platform?style=flat&color=0866FF)
 ![Last commit](https://img.shields.io/github/last-commit/ridloabelian/awesome-meta-platform?style=flat&color=0866FF)
@@ -28,6 +28,7 @@
 - [Graph API Clients](#graph-api-clients)
 - [WhatsApp Cloud API](#whatsapp-cloud-api)
 - [Instagram](#instagram)
+- [Threads API](#threads-api)
 - [Messenger Platform](#messenger-platform)
 - [Ad Library & Research](#ad-library--research)
 
@@ -45,6 +46,7 @@ Model Context Protocol servers that expose Meta APIs to LLM agents (Claude, Curs
 - [armavita-meta-ads-mcp](https://github.com/EfrainTorres/armavita-meta-ads-mcp) - IG & FB MCP for Meta Marketing API v26 with secure token redaction.
 - [oliverames/meta-mcp-server](https://github.com/oliverames/meta-mcp-server) - 200+ tool MCP server covering Meta's business platform (archived).
 - [facebook-ads-library-mcp](https://github.com/proxy-intell/facebook-ads-library-mcp) - MCP server querying Facebook's public Ad Library.
+- [whatsapp-mcp-server](https://github.com/FredShred7/whatsapp-mcp-server) - TypeScript MCP server for the WhatsApp Cloud API.
 
 ## Official Meta SDKs
 
@@ -60,6 +62,13 @@ Maintained by Meta / Facebook orgs.
 - [graph-api-webhooks-samples](https://github.com/fbsamples/graph-api-webhooks-samples) - Official sample clients for Graph API & Instagram webhooks (archived).
 - [whatsapp-api-examples](https://github.com/fbsamples/whatsapp-api-examples) - Official WhatsApp Cloud API usage examples.
 - [capi-param-builder](https://github.com/meta/capi-param-builder) - Official Conversions API parameter-quality builder.
+- [facebook-ios-sdk](https://github.com/meta/facebook-ios-sdk) - Official Swift and Objective-C SDK for integrating Facebook Platform with iOS & tvOS apps.
+- [facebook-android-sdk](https://github.com/meta/facebook-android-sdk) - Official Kotlin and Java SDK for integrating Android apps with Facebook Platform.
+- [facebook-for-woocommerce](https://github.com/meta/facebook-for-woocommerce) - Official Meta plugin connecting WooCommerce stores to Catalog, Pixel & CAPI.
+- [meta-for-magento2](https://github.com/meta/meta-for-magento2) - Official Meta plugin connecting Magento 2 stores to Catalog, Pixel & CAPI.
+- [WhatsApp-Flows-Tools](https://github.com/WhatsApp/WhatsApp-Flows-Tools) - Official tools and examples for building WhatsApp Flows.
+- [messenger-platform-samples](https://github.com/fbsamples/messenger-platform-samples) - Official Meta sample apps for the Messenger Platform.
+- [reels_publishing_apis](https://github.com/fbsamples/reels_publishing_apis) - Official Meta sample apps for the Reels Publishing APIs.
 
 ## Marketing API / Ads (Community)
 
@@ -83,6 +92,7 @@ Maintained by Meta / Facebook orgs.
 - [Django-facebook](https://github.com/tschellenbach/Django-facebook) - Facebook Open Graph implementation for Django.
 - [facepy](https://github.com/jgorset/facepy) - Pythonic wrapper around Facebook's Graph API.
 - [python-facebook](https://github.com/sns-sdks/python-facebook) - Simple Python wrapper for Facebook & Instagram Graph API.
+- [huandu/facebook](https://github.com/huandu/facebook) - Go SDK for the Facebook Graph API.
 
 ## WhatsApp Cloud API
 
@@ -94,6 +104,9 @@ Maintained by Meta / Facebook orgs.
 - [unoapi-cloud](https://github.com/clairton/unoapi-cloud) - Cloud-API-compatible interface without official signup.
 - [whatsapp-business-sdk](https://github.com/MarcosNicolau/whatsapp-business-sdk) - Node.js connector for WhatsApp Business APIs (TypeScript).
 - [WhatsApp-JS-SDK](https://github.com/great-detail/WhatsApp-JS-SDK) - WhatsApp Cloud API SDK for Node, Deno & Bun (CJS & ESM).
+- [PyWa](https://github.com/david-lev/pywa) - Python framework for building WhatsApp Cloud API bots and integrations.
+- [laravel-whatsapp](https://github.com/kstmostofa/laravel-whatsapp) - Laravel package supporting the official Meta WhatsApp Cloud API.
+- [whatsapp-business-java-api](https://github.com/Bindambc/whatsapp-business-java-api) - Java SDK implementing the official WhatsApp Cloud API.
 
 ## Instagram
 
@@ -104,6 +117,14 @@ Maintained by Meta / Facebook orgs.
 - [instagram-crawler](https://github.com/huaying/instagram-crawler) - Get Instagram posts/profile/hashtag data without the API.
 - [instagram-scraper](https://github.com/drawrowfly/instagram-scraper) - Scrape posts/hashtag/location data from Instagram.
 - [social-sdk](https://github.com/opencoredev/social-sdk) - TypeScript SDK for social platform integrations including Instagram and Threads.
+
+## Threads API
+
+Official samples and community libraries for Meta's Threads API.
+
+- [fbsamples/threads_api](https://github.com/fbsamples/threads_api) - Official Meta sample app demonstrating Threads API integration.
+- [threads.js](https://github.com/threadsjs/threads.js) - Node.js library for Meta's Threads API.
+- [PyThreads](https://github.com/marclove/pythreads) - Python wrapper for Meta's Threads API.
 
 ## Messenger Platform
 
