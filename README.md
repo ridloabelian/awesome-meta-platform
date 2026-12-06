@@ -104,10 +104,7 @@ Maintained by Meta / Facebook orgs.
 - [Instagram-Graph-API-Python](https://github.com/imakashsahu/Instagram-Graph-API-Python) - Python scripts for the Instagram Graph API.
 - [instagram-crawler](https://github.com/huaying/instagram-crawler) - Get Instagram posts/profile/hashtag data without the API.
 - [instagram-scraper](https://github.com/drawrowfly/instagram-scraper) - Scrape posts/hashtag/location data from Instagram.
-
-| Repository | Description |
-| --- | --- |
-| [social-sdk](https://github.com/opencoredev/social-sdk) | MIT-licensed TypeScript toolkit for social integrations, including Instagram. |
+- [social-sdk](https://github.com/opencoredev/social-sdk) - TypeScript SDK for social platform integrations including Instagram and Threads.
 
 ## Messenger Platform
 
