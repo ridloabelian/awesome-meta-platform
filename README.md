@@ -39,7 +39,7 @@
 Model Context Protocol servers that expose Meta APIs to LLM agents (Claude, Cursor, ChatGPT).
 
 - [notfair-plugin](https://github.com/nowork-studio/notfair-plugin) - Open-source SEO, GEO, and marketing skills for AI agents (incl. Meta Ads).
-- [pipeboard-co/meta-ads-mcp](https://github.com/pipeboard-co/meta-ads-mcp) - Meta Ads (Facebook/Instagram) MCP server for Claude, ChatGPT, Perplexity & Cursor.
+- [pipeboard-co/meta-ads-mcp](https://github.com/pipeboard-co/meta-ads-mcp) - Meta Ads (Facebook/Instagram) MCP server for Claude, ChatGPT, Perplexity & Cursor (archived).
 - [meta-ads-analyzer](https://github.com/mathiaschu/meta-ads-analyzer) - Meta Ads analyzer skill + MCP for Claude Code (Breakdown/Learning-phase insights).
 - [amekala/ads-mcp](https://github.com/amekala/ads-mcp) - MCP server managing campaigns across Google, Meta & LinkedIn Ads.
 - [mikusnuz/meta-ads-mcp](https://github.com/mikusnuz/meta-ads-mcp) - MCP server for Meta Marketing API v25.0 — 135 tools for FB & IG ads.
